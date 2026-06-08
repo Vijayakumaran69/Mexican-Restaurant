@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Sol | Bold Flavors. Endless Celebration.</title>
+  <meta name="description" content="Experience Casa Sol - a vibrant, premium Mexican rooftop dining and beach club destination. Savor authentic tacos, mezcal cocktails, and regional flavor journeys.">
+  
+  <!-- FontAwesome for Social Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Navigation Header -->
+  <header class="main-header" id="mainHeader">
+    <div class="nav-container">
+      <a href="#hero" class="logo" id="navLogo">
+        <!-- Custom Sun SVG logo -->
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="24" fill="#FF6B35" />
+          <path d="M50 5 L50 20 M50 80 L50 95 M5 50 L20 50 M80 50 L95 50 M18 18 L29 29 M71 71 L82 82 M18 82 L29 71 M71 18 L82 29" stroke="#00B8C4" stroke-width="6" stroke-linecap="round" />
+        </svg>
+        Casa<span>Sol</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#story" class="nav-link">Our Story</a></li>
+          <li><a href="#journey" class="nav-link">Flavor Journey</a></li>
+          <li><a href="#dishes" class="nav-link">Signature Menu</a></li>
+          <li><a href="#cocktail" class="nav-link">Cocktail Bar</a></li>
+          <li><a href="#events" class="nav-link">Fiesta Nights</a></li>
+          <li><a href="#reservation" class="nav-link">Reservations</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="#reservation" class="btn btn-secondary" id="headerBookBtn">Book a Table</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Sidebar Drawer -->
+  <div class="mobile-sidebar" id="mobileSidebar">
+    <button class="mobile-sidebar-close" id="mobileSidebarClose" aria-label="Close menu">&times;</button>
+    <ul class="mobile-sidebar-menu">
+      <li><a href="#hero" class="mobile-sidebar-link active">Home</a></li>
+      <li><a href="#story" class="mobile-sidebar-link">Our Story</a></li>
+      <li><a href="#journey" class="mobile-sidebar-link">Flavor Journey</a></li>
+      <li><a href="#dishes" class="mobile-sidebar-link">Signature Menu</a></li>
+      <li><a href="#cocktail" class="mobile-sidebar-link">Cocktail Bar</a></li>
+      <li><a href="#events" class="mobile-sidebar-link">Fiesta Nights</a></li>
+      <li><a href="#reservation" class="mobile-sidebar-link">Reservations</a></li>
+    </ul>
+    <div class="mobile-sidebar-cta">
+      <a href="#reservation" class="btn btn-primary" style="width: 100%;">Book a Table</a>
+    </div>
+  </div>
+
+  <!-- 1. Hero Section -->
+  <section class="hero" id="hero">
+    <!-- Floating SVGs -->
+    <div class="floating-element" style="top: 15%; left: 10%; animation-duration: 7s;">
+      <svg width="48" height="48" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 0 C40 30, 10 40, 0 50 C10 60, 40 70, 50 100 C60 70, 90 60, 100 50 C90 40, 60 30, 50 0 Z" fill="#00B8C4" />
+      </svg>
+    </div>
+    <div class="floating-element" style="top: 25%; right: 8%; animation-duration: 9s; animation-delay: 1s;">
+      <svg width="60" height="60" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="30" fill="#FF5A5F" opacity="0.8"/>
+        <path d="M50 5 L50 95 M5 50 L95 50" stroke="#FAF6EB" stroke-width="4"/>
+      </svg>
+    </div>
+    <div class="floating-element" style="bottom: 20%; left: 12%; animation-duration: 8s; animation-delay: 2s;">
+      <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 10 L60 40 L90 40 L65 60 L75 90 L50 70 L25 90 L35 60 L10 40 L40 40 Z" fill="#A7D129" />
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-tag">Welcome to Casa Sol</p>
+      <h1 class="hero-title">Every Meal Feels Like a <span>Fiesta</span></h1>
+      <p class="hero-desc">Experience authentic Mexican flavors, handcrafted cocktails, and unforgettable moments in a warm, coastal Tulum atmosphere.</p>
+      <div class="hero-btn-group">
+        <a href="#reservation" class="btn btn-primary">Book a Table</a>
+        <a href="#dishes" class="btn btn-secondary">Explore the Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Our Story Section -->
+  <section class="story reveal" id="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-images">
+          <div class="story-img-card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80" alt="Fresh street tacos with lime">
+          </div>
+          <div class="story-img-card">
+            <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80" alt="Vibrant Mexican rooftop bar atmosphere">
+          </div>
+          <div class="story-img-card floating-card">
+            <img src="https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=800&q=80" alt="Vibrant kitchen cooking">
+          </div>
+        </div>
+        
+        <div class="story-text">
+          <span class="section-tag">Our Roots</span>
+          <h2 class="section-title">Inspired by Mexico's Vibrant Soul</h2>
+          <p>Casa Sol was born from a passion for the colorful streets of Mexico City, the breezy beach clubs of Tulum, and the rich culinary heritage of regional markets. We bring you recipes passed down through generations, elevated with a modern coastal flair.</p>
+          <div class="story-highlight">
+            "Bold flavors, fresh coastal ingredients, and a warm, inviting social table where everyone is family."
+          </div>
+          <p>Every plate we serve is a tribute to the farmers, the market stalls, and the lively celebrations that define Mexican hospitality. We invite you to sit back, sip some mezcal, and join the celebration.</p>
+          <a href="#reservation" class="btn btn-primary">Join the Celebration</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Flavor Journey Section (Interactive Regions) -->
+  <section class="journey reveal" id="journey">
+    <div class="container">
+      <div style="text-align: center;">
+        <span class="section-tag">Flavor Journey</span>
+        <h2 class="section-title">Explore Mexico's Regions</h2>
+        <p class="section-desc" style="margin-left: auto; margin-right: auto;">Embark on an interactive culinary trip across the distinct regional flavors, signature ingredients, and styles that inspire our kitchen.</p>
+      </div>
+
+      <div class="journey-container">
+        <!-- Interactive Region Tabs -->
+        <div class="journey-tabs" id="journeyTabs">
+          <button class="journey-tab-btn active theme-baja" data-region="baja">Baja California</button>
+          <button class="journey-tab-btn theme-oaxaca" data-region="oaxaca">Oaxaca</button>
+          <button class="journey-tab-btn theme-yucatan" data-region="yucatan">Yucatán</button>
+          <button class="journey-tab-btn theme-cdmx" data-region="cdmx">Mexico City</button>
+          <button class="journey-tab-btn theme-jalisco" data-region="jalisco">Jalisco</button>
+        </div>
+
+        <!-- Regional Content Displays -->
+        <div class="journey-content-wrapper" id="journeyContent">
+          <!-- Baja California -->
+          <div class="journey-card active" id="card-baja">
+            <div class="journey-info">
+              <h3 class="journey-region">Baja California</h3>
+              <p class="journey-description">Famous for its fresh, breezy coastal culture and Pacific seafood. The Baja region combines light, crisp textures with bold citrus, fresh herbs, and spicy chilies, bringing beachside taco stalls straight to your table.</p>
+              <div class="journey-details-grid">
+                <div class="journey-detail-item">
+                  <h4>Signature Dish</h4>
+                  <p>Crispy Beer-Battered Fish Tacos</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Key Ingredient</h4>
+                  <p>Fresh Cilantro & Salsa Verde</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Drink Pairing</h4>
+                  <p>Ice-Cold Clamato Cerveza</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Vibe</h4>
+                  <p>Baja Coast Beachside Surf Club</p>
+                </div>
+              </div>
+            </div>
+            <div class="journey-visual">
+              <img src="https://images.unsplash.com/photo-1512838243191-e81e8f66f1fd?auto=format&fit=crop&w=800&q=80" alt="Baja California coastline and seafood vibe">
+            </div>
+          </div>
+
+          <!-- Oaxaca -->
+          <div class="journey-card" id="card-oaxaca">
+            <div class="journey-info">
+              <h3 class="journey-region">Oaxaca</h3>
+              <p class="journey-description">Known as the land of seven moles, Oaxaca is the heart of artisanal mezcal and deep culinary history. Expect smoky, rich, complex flavor profiles built from roasted chilies, dark cocoa, and local spices.</p>
+              <div class="journey-details-grid">
+                <div class="journey-detail-item">
+                  <h4>Signature Dish</h4>
+                  <p>Smoky Birria Quesotacos</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Key Ingredient</h4>
+                  <p>Ancho Chilies & Cocoa Beans</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Drink Pairing</h4>
+                  <p>Smoked Agave Mezcal Sour</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Vibe</h4>
+                  <p>Rustic, Earthy & Culturally Rich</p>
+                </div>
+              </div>
+            </div>
+            <div class="journey-visual">
+              <img src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&w=800&q=80" alt="Oaxaca local spices and pottery market">
+            </div>
+          </div>
+
+          <!-- Yucatán -->
+          <div class="journey-card" id="card-yucatan">
+            <div class="journey-info">
+              <h3 class="journey-region">Yucatán</h3>
+              <p class="journey-description">Drawing deeply from ancient Mayan heritage, Yucatán cuisine highlights citrus juices, bitter orange, banana leaf steaming, and bright pink pickled onions, making every bite burst with tangy zest.</p>
+              <div class="journey-details-grid">
+                <div class="journey-detail-item">
+                  <h4>Signature Dish</h4>
+                  <p>Slow-Roasted Cochinita Pibil</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Key Ingredient</h4>
+                  <p>Achiote Paste & Habanero</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Drink Pairing</h4>
+                  <p>Pineapple Sage Paloma</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Vibe</h4>
+                  <p>Tropical Jungles & Hidden Cenotes</p>
+                </div>
+              </div>
+            </div>
+            <div class="journey-visual">
+              <img src="https://images.unsplash.com/photo-1585468274952-66591e1d487f?auto=format&fit=crop&w=800&q=80" alt="Tropical Yucatán cenote vibe">
+            </div>
+          </div>
+
+          <!-- Mexico City -->
+          <div class="journey-card" id="card-cdmx">
+            <div class="journey-info">
+              <h3 class="journey-region">Mexico City (CDMX)</h3>
+              <p class="journey-description">A bustling metropolis where high-end contemporary dining meets lively urban street stands. Bold, fast-paced street tacos, loaded tostadas, and modern culinary twists keep CDMX at the center of food innovation.</p>
+              <div class="journey-details-grid">
+                <div class="journey-detail-item">
+                  <h4>Signature Dish</h4>
+                  <p>Carne Asada with Nopal Cactus</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Key Ingredient</h4>
+                  <p>Cotija Cheese & Lime Juice</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Drink Pairing</h4>
+                  <p>Classic Hibiscus Margarita</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Vibe</h4>
+                  <p>Energetic Modern Metropolitan</p>
+                </div>
+              </div>
+            </div>
+            <div class="journey-visual">
+              <img src="https://images.unsplash.com/photo-1580983187652-02737280f906?auto=format&fit=crop&w=800&q=80" alt="Mexico City lively street restaurant">
+            </div>
+          </div>
+
+          <!-- Jalisco -->
+          <div class="journey-card" id="card-jalisco">
+            <div class="journey-info">
+              <h3 class="journey-region">Jalisco</h3>
+              <p class="journey-description">The birthplace of tequila and mariachi. Jalisco flavors are warm, hearty, and deeply comforting, utilizing rich stews, roasted corn, fresh tomatoes, and the sweet caramel notes of cooked blue agave.</p>
+              <div class="journey-details-grid">
+                <div class="journey-detail-item">
+                  <h4>Signature Dish</h4>
+                  <p>Enchiladas Verdes with Tomatillo</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Key Ingredient</h4>
+                  <p>Blue Agave & Tomatillos</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Drink Pairing</h4>
+                  <p>Premium Reposado Tequila Flight</p>
+                </div>
+                <div class="journey-detail-item">
+                  <h4>Vibe</h4>
+                  <p>Golden Agave Fields & Celebrations</p>
+                </div>
+              </div>
+            </div>
+            <div class="journey-visual">
+              <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80" alt="Jalisco tequila agave fields">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Signature Dishes Section -->
+  <section class="dishes reveal" id="dishes">
+    <div class="container">
+      <div style="text-align: center;">
+        <span class="section-tag">Our Culinary Stars</span>
+        <h2 class="section-title">Signature Dishes</h2>
+        <p class="section-desc" style="margin-left: auto; margin-right: auto;">Crafted with handpicked ingredients, traditional cooking methods, and a splash of modern creativity.</p>
+      </div>
+
+      <div class="dishes-grid">
+        <!-- Birria Tacos -->
+        <div class="dish-card dish-birria">
+          <div class="dish-img-container">
+            <span class="dish-tag">Oaxaca Vibe</span>
+            <img src="https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=800&q=80" alt="Crispy Birria Quesotacos">
+          </div>
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3 class="dish-title">Birria Quesotacos</h3>
+              <span class="dish-price">$18</span>
+            </div>
+            <p class="dish-desc">Slow-braised beef inside crispy corn tortillas, loaded with melted Chihuahua cheese, fresh white onions, cilantro, and rich consommé dipping broth.</p>
+            <div class="dish-footer">
+              <div class="dish-spicy" title="Spicy Level: Medium">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              </div>
+              <button class="dish-order-btn" onclick="location.href='#reservation'">
+                Reserve Table
+                <svg viewBox="0 0 24 24"><path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42L16.86 11H5v2z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carne Asada -->
+        <div class="dish-card dish-carne">
+          <div class="dish-img-container">
+            <span class="dish-tag">CDMX Style</span>
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Grilled Carne Asada Steak">
+          </div>
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3 class="dish-title">Carne Asada Especial</h3>
+              <span class="dish-price">$29</span>
+            </div>
+            <p class="dish-desc">Charcoal-grilled premium skirt steak, served with charred spring onions, grilled nopal cactus, spicy guacamole, handmade corn tortillas, and black beans.</p>
+            <div class="dish-footer">
+              <div class="dish-spicy" title="Spicy Level: Low">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              </div>
+              <button class="dish-order-btn" onclick="location.href='#reservation'">
+                Reserve Table
+                <svg viewBox="0 0 24 24"><path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42L16.86 11H5v2z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cochinita Pibil -->
+        <div class="dish-card dish-pibil">
+          <div class="dish-img-container">
+            <span class="dish-tag">Mayan Recipe</span>
+            <img src="https://images.unsplash.com/photo-1615870216519-2f9fa575fa5c?auto=format&fit=crop&w=800&q=80" alt="Slow roasted Cochinita Pibil">
+          </div>
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3 class="dish-title">Cochinita Pibil Tacos</h3>
+              <span class="dish-price">$16</span>
+            </div>
+            <p class="dish-desc">Slow-roasted citrus pork marinated in robust achiote paste and bitter orange, steamed inside banana leaves, topped with pickled red onions and habanero salsa.</p>
+            <div class="dish-footer">
+              <div class="dish-spicy" title="Spicy Level: High">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              </div>
+              <button class="dish-order-btn" onclick="location.href='#reservation'">
+                Reserve Table
+                <svg viewBox="0 0 24 24"><path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42L16.86 11H5v2z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Baja Fish Tacos -->
+        <div class="dish-card dish-fish">
+          <div class="dish-img-container">
+            <span class="dish-tag">Coastal Classic</span>
+            <img src="https://images.unsplash.com/photo-1512838243191-e81e8f66f1fd?auto=format&fit=crop&w=800&q=80" alt="Baja Fish Tacos">
+          </div>
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3 class="dish-title">Baja Crispy Fish Tacos</h3>
+              <span class="dish-price">$15</span>
+            </div>
+            <p class="dish-desc">Crispy beer-battered fresh sea bass on warm flour tortillas, topped with shredded green cabbage, fresh pico de gallo, and a smoky chipotle lime crema.</p>
+            <div class="dish-footer">
+              <div class="dish-spicy" title="Spicy Level: Low">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              </div>
+              <button class="dish-order-btn" onclick="location.href='#reservation'">
+                Reserve Table
+                <svg viewBox="0 0 24 24"><path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42L16.86 11H5v2z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Enchiladas Verdes -->
+        <div class="dish-card dish-verdes">
+          <div class="dish-img-container">
+            <span class="dish-tag">Comfort Food</span>
+            <img src="https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=800&q=80" alt="Enchiladas Verdes">
+          </div>
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3 class="dish-title">Enchiladas Verdes</h3>
+              <span class="dish-price">$19</span>
+            </div>
+            <p class="dish-desc">Shredded free-range chicken wrapped in corn tortillas, baked in tangy tomatillo cilantro verde salsa, topped with sour cream, cotija cheese, and pickled onions.</p>
+            <div class="dish-footer">
+              <div class="dish-spicy" title="Spicy Level: Medium">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              </div>
+              <button class="dish-order-btn" onclick="location.href='#reservation'">
+                Reserve Table
+                <svg viewBox="0 0 24 24"><path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42L16.86 11H5v2z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Churros -->
+        <div class="dish-card dish-churros">
+          <div class="dish-img-container">
+            <span class="dish-tag">Sweet Celebration</span>
+            <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80" alt="Mexican churros with chocolate sauce">
+          </div>
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3 class="dish-title">House Churros</h3>
+              <span class="dish-price">$10</span>
+            </div>
+            <p class="dish-desc">Crispy golden Mexican pastry sticks dusted in cinnamon sugar, served warm with rich dark chocolate fudge and cajeta (caramelized goat's milk) dipping sauce.</p>
+            <div class="dish-footer">
+              <div class="dish-spicy" title="Spicy Level: None">
+                <!-- No spicy icon -->
+              </div>
+              <button class="dish-order-btn" onclick="location.href='#reservation'">
+                Reserve Table
+                <svg viewBox="0 0 24 24"><path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42L16.86 11H5v2z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Cocktail Bar Experience Section -->
+  <section class="cocktail reveal" id="cocktail">
+    <div class="container">
+      <div class="cocktail-grid">
+        <div class="cocktail-showcase" id="cocktailShowcase">
+          <img src="https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=800&q=80" alt="Signature Margarita with salt rim" id="showcaseImg">
+          <div class="cocktail-card-overlay">
+            <h4 id="showcaseTitle">Classic Hibiscus Margarita</h4>
+            <p id="showcaseDesc">House tequila, freshly squeezed lime juice, organic agave, infused hibiscus tea, and a fine volcanic salt rim.</p>
+          </div>
+        </div>
+
+        <div>
+          <span class="section-tag">Agave & Smoke</span>
+          <h2 class="section-title">The Agave Cocktail Bar</h2>
+          <p class="section-desc">We craft every cocktail with pure agaves, house-pressed juices, and fresh tropical herbs. Discover our favorites below or select one to preview its profile.</p>
+          
+          <div class="cocktail-menu-list" id="cocktailMenuList">
+            <!-- Margarita -->
+            <div class="cocktail-item active" data-img="https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=800&q=80" data-title="Classic Hibiscus Margarita" data-desc="House tequila, freshly squeezed lime juice, organic agave, infused hibiscus tea, and a fine volcanic salt rim.">
+              <div class="cocktail-icon-container">
+                <i class="fa-solid fa-glass-martini-alt"></i>
+              </div>
+              <div class="cocktail-item-info">
+                <div class="cocktail-item-header">
+                  <span class="cocktail-item-name">Hibiscus Margarita</span>
+                  <span class="cocktail-item-price">$15</span>
+                </div>
+                <p class="cocktail-item-desc">Premium silver tequila, fresh lime, organic agave, dried hibiscus flower rim.</p>
+              </div>
+            </div>
+
+            <!-- Mezcal Cocktail -->
+            <div class="cocktail-item" data-img="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80" data-title="Oaxacan Smoke Sour" data-desc="Smoky artisanal Espadin Mezcal, fresh passionfruit pulp, lime juice, egg white foam, and a dust of toasted worm salt.">
+              <div class="cocktail-icon-container">
+                <i class="fa-solid fa-whiskey-glass"></i>
+              </div>
+              <div class="cocktail-item-info">
+                <div class="cocktail-item-header">
+                  <span class="cocktail-item-name">Oaxacan Smoke Sour</span>
+                  <span class="cocktail-item-price">$17</span>
+                </div>
+                <p class="cocktail-item-desc">Smoky Espadín mezcal, fresh passionfruit, egg white, volcanic salt dust.</p>
+              </div>
+            </div>
+
+            <!-- Paloma -->
+            <div class="cocktail-item" data-img="https://images.unsplash.com/photo-1572111504021-40abd3479ee3?auto=format&fit=crop&w=800&q=80" data-title="Pineapple Sage Paloma" data-desc="Reposado tequila, grilled pineapple puree, pink grapefruit soda, fresh lime juice, and a rim of toasted sage sugar.">
+              <div class="cocktail-icon-container">
+                <i class="fa-solid fa-glass-water"></i>
+              </div>
+              <div class="cocktail-item-info">
+                <div class="cocktail-item-header">
+                  <span class="cocktail-item-name">Pineapple Sage Paloma</span>
+                  <span class="cocktail-item-price">$16</span>
+                </div>
+                <p class="cocktail-item-desc">Reposado tequila, pink grapefruit, grilled pineapple reduction, fresh sage.</p>
+              </div>
+            </div>
+
+            <!-- Tequila Flight -->
+            <div class="cocktail-item" data-img="https://images.unsplash.com/photo-1516535794938-6063878f28cc?auto=format&fit=crop&w=800&q=80" data-title="Artisanal Agave Flights" data-desc="A premium flight of Blanco, Reposado, and Añejo tequilas paired with house-made orange slices, chili salts, and a spicy sangrita back.">
+              <div class="cocktail-icon-container">
+                <i class="fa-solid fa-wine-glass"></i>
+              </div>
+              <div class="cocktail-item-info">
+                <div class="cocktail-item-header">
+                  <span class="cocktail-item-name">Casa Sol Agave Flight</span>
+                  <span class="cocktail-item-price">$32</span>
+                </div>
+                <p class="cocktail-item-desc">Three curate tastes of premium small-batch agaves with blood orange slices.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Why Guests Love Casa Sol (Stats) -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <!-- Recipes -->
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 19.4c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.9-1.9C9.2 19.58 10.56 20 12 20c4.97 0 9-4.03 9-9s-4.03-9-9-9zm0 15c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6z"/>
+            </svg>
+          </div>
+          <div class="stat-number" data-target="20">0</div>
+          <div class="stat-label">Years of Recipes</div>
+        </div>
+
+        <!-- Guests Served -->
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+            </svg>
+          </div>
+          <div class="stat-number" data-target="50000">0</div>
+          <div class="stat-label">Guests Served</div>
+        </div>
+
+        <!-- Dishes -->
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8.1 13.34l2.83-2.83 8.49 8.49-2.83 2.83-8.49-8.49zm2.12-7.78L13.05 2.7l8.49 8.49-2.83 2.83-8.49-8.49zM5.27 10.51L2.44 13.34l8.49 8.49 2.83-2.83-8.49-8.49z"/>
+            </svg>
+          </div>
+          <div class="stat-number" data-target="100">0</div>
+          <div class="stat-label">Signature Dishes</div>
+        </div>
+
+        <!-- Celebrations -->
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+            </svg>
+          </div>
+          <div class="stat-number" data-target="500">0</div>
+          <div class="stat-label">Celebrations Hosted</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Fiesta Nights Section (Events Accordion) -->
+  <section class="events reveal" id="events">
+    <div class="container">
+      <div class="events-container">
+        <div class="events-banner">
+          <div class="events-banner-header">
+            <span class="section-tag" style="background: rgba(255, 255, 255, 0.2); color: var(--white);">Live Events</span>
+            <h3>Every Night is a Fiesta</h3>
+            <p>From live acoustics to Latin house DJs, salsa workshops, and margarita specials, there's always something going on under our string lights.</p>
+          </div>
+          <div>
+            <a href="#reservation" class="btn btn-accent">Reserve for Event</a>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-title">Weekly Celebrations</h2>
+          <p class="section-desc">Check out what we have planned for the week. Tap on any celebration night to see details and times.</p>
+          
+          <div class="events-accordion" id="eventsAccordion">
+            <!-- Taco Tuesdays -->
+            <div class="event-accordion-item active">
+              <div class="event-accordion-header">
+                <div class="event-header-left">
+                  <span class="event-day-tag">Tuesdays</span>
+                  <span class="event-title-main">Taco Tuesday Fiesta</span>
+                </div>
+                <span class="event-toggle-icon"><i class="fa-solid fa-chevron-down"></i></span>
+              </div>
+              <div class="event-accordion-content">
+                <p class="event-details-text">Feast on unlimited custom street tacos at our lively live carving stations. Enjoy special pricing on ice-cold Mexican draft beers and frozen margaritas all day.</p>
+                <div class="event-meta-info">
+                  <span><i class="fa-solid fa-clock"></i> 4:00 PM - 11:00 PM</span>
+                  <span><i class="fa-solid fa-tags"></i> Tacos $3 & Margaritas $7</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Salsa & Bachata -->
+            <div class="event-accordion-item">
+              <div class="event-accordion-header">
+                <div class="event-header-left">
+                  <span class="event-day-tag">Thursdays</span>
+                  <span class="event-title-main">Salsa Nights</span>
+                </div>
+                <span class="event-toggle-icon"><i class="fa-solid fa-chevron-down"></i></span>
+              </div>
+              <div class="event-accordion-content">
+                <p class="event-details-text">Lace up your dancing shoes! Enjoy professional salsa workshops followed by live brass music and a social dance party on the main terrace.</p>
+                <div class="event-meta-info">
+                  <span><i class="fa-solid fa-clock"></i> 7:30 PM - Late</span>
+                  <span><i class="fa-solid fa-music"></i> Live Latin Brass Band</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Friday DJ -->
+            <div class="event-accordion-item">
+              <div class="event-accordion-header">
+                <div class="event-header-left">
+                  <span class="event-day-tag">Fridays</span>
+                  <span class="event-title-main">Tulum Beach Vibes</span>
+                </div>
+                <span class="event-toggle-icon"><i class="fa-solid fa-chevron-down"></i></span>
+              </div>
+              <div class="event-accordion-content">
+                <p class="event-details-text">Experience sunset beach club music. Our guest DJs spin deep house and modern Latin beats while you enjoy fireside lounges and mezcal flights.</p>
+                <div class="event-meta-info">
+                  <span><i class="fa-solid fa-clock"></i> 6:00 PM - Late</span>
+                  <span><i class="fa-solid fa-headphones"></i> Resident & Guest DJs</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Weekend Brunch -->
+            <div class="event-accordion-item">
+              <div class="event-accordion-header">
+                <div class="event-header-left">
+                  <span class="event-day-tag">Weekend</span>
+                  <span class="event-title-main">Baja Coastal Brunch</span>
+                </div>
+                <span class="event-toggle-icon"><i class="fa-solid fa-chevron-down"></i></span>
+              </div>
+              <div class="event-accordion-content">
+                <p class="event-details-text">Slow down your weekend with fresh bottomless micheladas, chilaquiles verdes, tropical fruit bowls, and acoustic Mexican guitar performances.</p>
+                <div class="event-meta-info">
+                  <span><i class="fa-solid fa-clock"></i> 11:00 AM - 3:00 PM</span>
+                  <span><i class="fa-solid fa-guitar"></i> Acoustic Live Music</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Chef & Culture Section -->
+  <section class="chef reveal" id="chef">
+    <div class="container">
+      <div class="chef-grid">
+        <div class="chef-image-container">
+          <div class="chef-img">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=80" alt="Chef Eduardo Santizo prepping ingredients">
+          </div>
+          <div class="chef-floating-quote">
+            <p>"Cooking is about sharing the dynamic history, fire, and celebration of my homeland."</p>
+            <cite>- Chef Eduardo Santizo</cite>
+          </div>
+        </div>
+
+        <div class="chef-info">
+          <span class="section-tag">The Fire Within</span>
+          <h3 class="section-title">The Culinary Artisan</h3>
+          <p>Chef Eduardo Santizo spent fifteen years traveling through the culinary regions of Oaxaca, Jalisco, and Yucatán, learning ancient recipes from home cooks and masters alike.</p>
+          <p>At Casa Sol, he combines traditional techniques—like slow-roasting pork in banana leaves and stone-grinding blue corn—with contemporary aesthetics and fresh Pacific coastal elements.</p>
+          
+          <div class="chef-credentials">
+            <div class="credential-item">
+              <span class="credential-title">Focus</span>
+              <span class="credential-desc">Artisanal Corn & Agave Pairs</span>
+            </div>
+            <div class="credential-item">
+              <span class="credential-title">Technique</span>
+              <span class="credential-desc">Ancient Wood-Fire Pit Smoking</span>
+            </div>
+            <div class="credential-item">
+              <span class="credential-title">Roots</span>
+              <span class="credential-desc">Oaxaca De Juárez</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Gallery Section (Asymmetrical Masonry Grid) -->
+  <section class="gallery reveal" id="gallery">
+    <div class="container">
+      <div style="text-align: center;">
+        <span class="section-tag">Visual Feast</span>
+        <h2 class="section-title">Sol Snapshot Gallery</h2>
+        <p class="section-desc" style="margin-left: auto; margin-right: auto;">Glance inside our lively terraces, colorful tables, handcrafted mezcals, and guests enjoying the vibe.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- 1 -->
+        <div class="gallery-item gallery-item-w2 gallery-item-h2">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Restaurant Interior Vibe">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Tulum Lounge Terrace</h4>
+            <span class="gallery-tag">Spaces</span>
+          </div>
+        </div>
+        <!-- 2 -->
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1525268771113-32d9e9021a97?auto=format&fit=crop&w=600&q=80" alt="Guests Enjoying Margaritas">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Fiesta Moments</h4>
+            <span class="gallery-tag">Social</span>
+          </div>
+        </div>
+        <!-- 3 -->
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=600&q=80" alt="Signature Cocktails close up">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Craft Cocktails</h4>
+            <span class="gallery-tag">Bar</span>
+          </div>
+        </div>
+        <!-- 4 -->
+        <div class="gallery-item gallery-item-h2">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Ocean Sunset Vibe">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Coastal Sunsets</h4>
+            <span class="gallery-tag">Inspiration</span>
+          </div>
+        </div>
+        <!-- 5 -->
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1541614101331-1a5a3a194e92?auto=format&fit=crop&w=600&q=80" alt="Chef plating fresh tacos">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Crafting Plates</h4>
+            <span class="gallery-tag">Kitchen</span>
+          </div>
+        </div>
+        <!-- 6 -->
+        <div class="gallery-item gallery-item-w2">
+          <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80" alt="Fresh street tacos basket">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Fresh Platter Night</h4>
+            <span class="gallery-tag">Plates</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Testimonials Section -->
+  <section class="testimonials reveal" id="testimonials">
+    <div class="container">
+      <div style="text-align: center;">
+        <span class="section-tag">Guests Feedbacks</span>
+        <h2 class="section-title">What Our Family Says</h2>
+        <p class="section-desc" style="margin-left: auto; margin-right: auto;">Hear from visitors who shared their celebrations, dinners, and sunset cocktails with us.</p>
+      </div>
+
+      <div class="testimonials-slider">
+        <!-- Card 1 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Casa Sol has the absolute best vibe in the city! The rooftop feels exactly like a Tulum beach club. The Birria tacos are crispy and delicious, and the mezcal sour was amazing."</p>
+          </div>
+          <div class="testimonial-user">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Sophia Rodriguez">
+            </div>
+            <div class="testimonial-user-info">
+              <h4>Sophia Rodriguez</h4>
+              <p>Weekend regulars</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"We hosted my sister's birthday for 30 guests on their outdoor terrace. The hospitality was exceptional, the music kept everyone dancing, and the tequila flights were top-tier!"</p>
+          </div>
+          <div class="testimonial-user">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Marcus Thompson">
+            </div>
+            <div class="testimonial-user-info">
+              <h4>Marcus Thompson</h4>
+              <p>Event client</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Outstanding flavors! You can taste the authenticity in the Cochinita Pibil. The green enchiladas had the perfect level of spicy kick. Will definitely be returning next week."</p>
+          </div>
+          <div class="testimonial-user">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&q=80" alt="Elena Varela">
+            </div>
+            <div class="testimonial-user-info">
+              <h4>Elena Varela</h4>
+              <p>Food Blogger</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Reservation Section -->
+  <section class="reservation reveal" id="reservation">
+    <div class="container">
+      <div class="reservation-card">
+        <div class="reservation-visual-banner">
+          <div class="reservation-visual-text">
+            <span class="section-tag" style="background: rgba(255,255,255,0.2); color: var(--white);">Set Your Table</span>
+            <h3>Book Your Fiesta</h3>
+            <p>Join us on our sun-soaked terrace or inside our lively agave lounge. Save your spot today.</p>
+          </div>
+          
+          <div class="reservation-features">
+            <div class="res-feature-item">
+              <div class="res-feature-icon"><i class="fa-solid fa-umbrella-beach"></i></div>
+              <span>Beautiful Outdoor Terrace Seats</span>
+            </div>
+            <div class="res-feature-item">
+              <div class="res-feature-icon"><i class="fa-solid fa-martini-glass-citrus"></i></div>
+              <span>Access to Agave Bar Lounge</span>
+            </div>
+            <div class="res-feature-item">
+              <div class="res-feature-icon"><i class="fa-solid fa-guitar"></i></div>
+              <span>Live Weekly Entertainments</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reservation-form-container">
+          <h3>Table Reservations</h3>
+          <form class="reservation-form" id="resForm">
+            <div class="form-group">
+              <label for="resName">Full Name</label>
+              <input type="text" id="resName" class="form-control" placeholder="Your Name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="resGuests">Number of Guests</label>
+              <select id="resGuests" class="form-control" required>
+                <option value="2">2 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="8">8+ Guests (Large Party)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="resDate">Select Date</label>
+              <input type="date" id="resDate" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+              <label for="resTime">Select Time</label>
+              <select id="resTime" class="form-control" required>
+                <option value="17:00">5:00 PM (Sunset)</option>
+                <option value="18:30">6:30 PM</option>
+                <option value="20:00">8:00 PM (Fiesta Vibe)</option>
+                <option value="21:30">9:30 PM</option>
+              </select>
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="resOccasion">Special Occasion</label>
+              <select id="resOccasion" class="form-control">
+                <option value="none">Just Dining Out</option>
+                <option value="birthday">Birthday Celebration</option>
+                <option value="anniversary">Anniversary</option>
+                <option value="date">Romantic Date Night</option>
+              </select>
+            </div>
+
+            <div class="form-group form-group-full" style="margin-top: 10px;">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Booking</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Success Modal Overlay -->
+  <div class="modal-overlay" id="resModalOverlay">
+    <div class="modal-card">
+      <div class="modal-success-icon">
+        <i class="fa-solid fa-circle-check"></i>
+      </div>
+      <h3 id="modalTitle">Table Reserved!</h3>
+      <p id="modalMessage">We are excited to host your party. A confirmation text and email have been sent with your booking details.</p>
+      <button class="btn btn-primary" id="modalCloseBtn">Awesome, See You Soon!</button>
+    </div>
+  </div>
+
+  <!-- 12. FAQ Section -->
+  <section class="faq reveal" id="faq">
+    <div class="container">
+      <div style="text-align: center;">
+        <span class="section-tag">Have Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-desc" style="margin-left: auto; margin-right: auto;">Everything you need to know about dining, events, and bookings at Casa Sol.</p>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-list" id="faqList">
+          <!-- FAQ 1 -->
+          <div class="faq-item">
+            <div class="faq-header">
+              <span class="faq-question">What is the dress code at Casa Sol?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </div>
+            <div class="faq-content">
+              <p class="faq-answer">We embrace a casual yet upscale coastal resort style (smart-casual). Think resort wear, linen shirts, summery dresses, and neat footwear. Swimwear or sports jerseys are not permitted.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <div class="faq-header">
+              <span class="faq-question">Do you offer vegetarian and gluten-free choices?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </div>
+            <div class="faq-content">
+              <p class="faq-answer">Yes, absolutely! The majority of our corn tortillas are naturally gluten-free. We also offer loaded vegan and vegetarian tacos, cactus salads, and plant-based appetizers. Please inform your server of any severe allergies.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <div class="faq-header">
+              <span class="faq-question">Are children allowed during Fiesta Nights?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </div>
+            <div class="faq-content">
+              <p class="faq-answer">Children are welcome at our family-oriented tables and brunch hours. However, our Friday and Saturday Fiesta Nights (after 8:00 PM) cater to a livelier social atmosphere with age limits of 21+ for bar seating.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <div class="faq-header">
+              <span class="faq-question">Can we book a private celebration or event?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </div>
+            <div class="faq-content">
+              <p class="faq-answer">Yes, we specialize in celebrations! We offer private reservations for parts of our terrace or the full rooftop. Custom menus, cocktail packages, and Latin entertainment can be organized. Please select the large group option or drop us a message.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. Contact & Hours Section -->
+  <section class="contact reveal" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div>
+            <span class="section-tag">Find Us</span>
+            <h2 class="section-title">We're Waiting For You</h2>
+            <p class="section-desc" style="margin-bottom: 20px;">Drop by, enjoy the ocean breeze, and share a cocktail. Reach out if you need assistance.</p>
+          </div>
+
+          <!-- Location -->
+          <div class="contact-group">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-details">
+              <h4>Location</h4>
+              <p>420 Ocean Boulevard, Rooftop Terrace<br>Cancun Hotel Zone, Mexico</p>
+            </div>
+          </div>
+
+          <!-- Opening Hours -->
+          <div class="contact-group">
+            <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+            <div class="contact-details">
+              <h4>Fiesta Hours</h4>
+              <p>Tuesday - Thursday: 4:00 PM - 11:30 PM<br>Friday - Sunday: 11:00 AM - 1:00 AM<br>Closed on Mondays</p>
+            </div>
+          </div>
+
+          <!-- Phone & Email -->
+          <div class="contact-group">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-details">
+              <h4>Say Hola</h4>
+              <p>
+                Phone: <a href="tel:+529985551234">+52 998 555 1234</a><br>
+                Email: <a href="mailto:hola@casasolcancun.com">hola@casasolcancun.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-map-container">
+          <!-- Styled Illustrated Custom Map -->
+          <div class="styled-map">
+            <div class="map-card">
+              <div class="map-pin-icon">
+                <i class="fa-solid fa-location-arrow"></i>
+              </div>
+              <h4>Casa Sol Rooftop</h4>
+              <p>Cancun Hotel Zone (Overlooking the Lagoon & Ocean)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14. Footer Section -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>
+          <svg width="24" height="24" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle; margin-right: 6px;">
+            <circle cx="50" cy="50" r="24" fill="#FF6B35" />
+            <path d="M50 5 L50 20 M50 80 L50 95 M5 50 L20 50 M80 50 L95 50" stroke="#00B8C4" stroke-width="6" />
+          </svg>
+          Casa<span>Sol</span>
+        </h3>
+        <p>"Bold Flavors. Endless Celebration." Sit back, relax, and savor the spirit of modern coastal Mexico.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" class="social-btn" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul class="footer-links-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#journey">Flavor Journey</a></li>
+          <li><a href="#dishes">Signature Menu</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Reserve & Join</h4>
+        <ul class="footer-links-list">
+          <li><a href="#cocktail">Cocktail Lounge</a></li>
+          <li><a href="#events">Weekly Events</a></li>
+          <li><a href="#reservation">Table Booking</a></li>
+          <li><a href="#faq">FAQs & Policies</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Stay in the Loop</h4>
+        <p>Subscribe to receive fiesta announcements, private menu tastings, and secret party invitations.</p>
+        <form class="newsletter-form" id="newsForm">
+          <input type="email" class="newsletter-input" placeholder="Your Email Address" required>
+          <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+            <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Casa Sol Restaurant Bar. All rights reserved.</p>
+      <p>Designed for Ultimate Coastal Celebration.</p>
+    </div>
+  </footer>
+
+  <!-- Custom Scripts -->
+  <script src="scripts.js"></script>
+</body>
+</html>
